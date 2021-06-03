@@ -1,1 +1,1 @@
-Welcome to the python-sample wiki! BY: MOHAMMED ISRAIL
+Welcome to the python-sample wiki!
